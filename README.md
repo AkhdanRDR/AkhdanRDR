@@ -35,3 +35,14 @@ AI-based Learning Management System combining adaptive learning, smart analytics
   <img src="https://github-stats-extended.vercel.app/api?username=AkhdanRDR&show_icons=true&hide_border=true&theme=transparent" height="150" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AkhdanRDR&layout=compact&hide_border=true&theme=transparent" height="150" />
 </p>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="git-info-combine/heatmap-dark.svg"
+  >
+  <img
+    alt="GitHub and GitLab contributions"
+    src="git-info-combine/heatmap-light.svg"
+  >
+</picture>
