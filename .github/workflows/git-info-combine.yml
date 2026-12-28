@@ -16,6 +16,23 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Debug GitLab API
+        env:
+          GITLAB_URL: ${{ secrets.GIC_GITLAB_URL }}
+          GITLAB_TOKEN: ${{ secrets.GIC_GITLAB_TOKEN }}
+        run: |
+          URL="${GITLAB_URL%/}/api/v4/user"
+
+          STATUS=$(curl -sS \
+            -o response.json \
+            -w "%{http_code}" \
+            -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+            "$URL")
+
+          echo "HTTP Status: $STATUS"
+          echo "Response:"
+          cat response.json
+
       - uses: Kingpin-Apps/git-info-combine@v1
         with:
           github-token: ${{ secrets.GIC_GITHUB_TOKEN }}
