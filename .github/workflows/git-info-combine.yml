@@ -1,0 +1,26 @@
+
+name: Git-info-combine
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: Kingpin-Apps/git-info-combine@v1
+        with:
+          github-token: ${{ secrets.GIC_GITHUB_TOKEN }}
+          gitlab-token: ${{ secrets.GIC_GITLAB_TOKEN }}
+          gitlab-url: ${{ secrets.GIC_GITLAB_URL }}
+          cards: heatmap,stats,languages,hosts
+          heatmap-range: last-year
+          theme: auto
