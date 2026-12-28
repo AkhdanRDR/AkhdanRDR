@@ -32,6 +32,6 @@ AI-based Learning Management System combining adaptive learning, smart analytics
 ### 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AkhdanRDR&show_icons=true&hide_border=true&theme=transparent" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkhdanRDR&layout=compact&hide_border=true&theme=transparent" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AkhdanRDR&show_icons=true&hide_border=true&theme=transparent" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AkhdanRDR&layout=compact&hide_border=true&theme=transparent" height="150" />
 </p>
