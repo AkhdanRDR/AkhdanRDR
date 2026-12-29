@@ -46,3 +46,7 @@ AI-based Learning Management System combining adaptive learning, smart analytics
     src="git-info-combine/heatmap-light.svg"
   >
 </picture>
+
+### GitLab Activity
+
+![GitLab Activity](./gitlab-activity.svg)
